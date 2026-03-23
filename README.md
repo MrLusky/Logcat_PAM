@@ -1,18 +1,10 @@
-# Meu App Android
-
-Aplicativo desenvolvido no Android Studio com o objetivo de praticar desenvolvimento mobile.
-
----
-
-## Logcat
+# Logcat
 
 O Logcat é uma ferramenta que mostra mensagens do sistema e do aplicativo em tempo real, sendo essencial para identificar erros e acompanhar o funcionamento do app.
 
 ---
 
 ## Log de Erro (Error)
-
-![Erro](images/error.png)
 
 Este log mostra um erro ocorrido durante a execução do aplicativo.
 Ele é importante para identificar falhas que podem impedir o funcionamento correto.
@@ -21,15 +13,11 @@ Ele é importante para identificar falhas que podem impedir o funcionamento corr
 
 ## Log de Informação (Info)
 
-![Info](images/info.png)
-
 Esse tipo de log apresenta informações gerais sobre o funcionamento do aplicativo, como ações realizadas com sucesso.
 
 ---
 
 ## Log de Depuração (Debug)
-
-![Debug](images/debug.png)
 
 Utilizado para acompanhar o fluxo do código durante o desenvolvimento, ajudando a entender o comportamento do app.
 
@@ -37,20 +25,13 @@ Utilizado para acompanhar o fluxo do código durante o desenvolvimento, ajudando
 
 ## Log de Aviso (Warning)
 
-![Warning](images/warning.png)
-
 Indica possíveis problemas que não impedem o funcionamento, mas que podem causar erros no futuro.
 
 ---
 
 ## Execução do App
 
-![Execução](images/app.png)
-
 Nesta imagem é possível ver um trecho do código junto com a interface do aplicativo em funcionamento, demonstrando a execução prática do projeto.
 
----
+<img width="1920" height="1042" alt="Logcat" src="https://github.com/user-attachments/assets/e08da5e4-0924-498a-895d-4c8e6b586092" />
 
-## Desenvolvedora
-
-Projeto desenvolvido por Mariana Rigueiro.
